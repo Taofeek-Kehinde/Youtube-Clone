@@ -1,0 +1,325 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@200;400;500;600;700;800;900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+    font-family: 'Roboto', sans-serif;
+}
+
+*:focus{
+    outline: none;
+}
+body{
+    position: sticky;
+    background: #212121;
+}
+/* Now am working on the Youtube Guys check this out am about to run the code */
+.navbar{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    padding: 0 2.5vw;
+    background-color: #212121;
+}
+
+.logo{
+    margin-left: 10px;
+    width: 25px;
+}
+#logo_txt{
+    padding-left: 10px;
+    color: #fff;
+}
+.toggle-btn{
+    width: 20px;
+    height: 20px;
+    position: relative;
+    cursor: pointer;
+    color: #fff;
+    font-size: 20px;
+}.toggle-btn span{
+    position: absolute;
+    width: 100%;
+    height: 2px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: #979797;
+}
+.toggle-btn span:nth-child(1){
+    top: 0;
+
+}
+.toggle-btn span:nth-child(3){
+   top: 100%;
+}
+
+.search-container{
+    display: flex;
+    align-items: center;
+    flex: 0 1 685px;
+   margin-left: 300px;
+  }
+  .search-container form{
+    position: relative;
+    width: 100%;
+    border: 1px solid #fff;
+
+  }
+  .search-container input{
+    height: 40px;
+    display: flex;
+    align-items: center;
+    width: 100%;
+    background-color:#212121;
+    border: 1px solid rgba(225, 225,  225, .1);
+    padding: 12px;
+    color: #fff;
+    font-size: 1rem;
+  }
+  .search{
+    min-width: 50px;
+    height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 20;
+    background-color: #313131;
+    outline: none;
+    border: none;
+    color: #fff;
+   }
+   i{
+    font-size: 1.5rem;
+    color: #fff;
+}
+  .mic{
+    height: 40px;
+    min-width: 40px;
+    border-radius: 50%;
+    outline: none;
+    border: none;
+    margin-left: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: transparent;
+
+  }
+.user-options{
+    height: 35px;
+    display: flex;
+    margin-left: auto;
+    align-items: center;
+    font-size: 1.5rem;
+}
+.user-options {
+    color: #fff;
+}
+.user-dp{
+    cursor: pointer;
+    height: 30px;
+    width: 30px;
+    border-radius: 50%;
+    overflow: hidden;
+
+}
+.user-dp img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+h4{
+    font-size: .9rem;
+    text-transform: uppercase;
+    color: #aaa;
+    margin-left: 20px;
+}
+hr{
+        border:  1px solid rgba(225, 225,  225, 0.1);
+        margin: 12px 0;
+}
+ /* scrollbar style */
+ ::-webkit-scrollbar{
+    width: 8px;
+  }
+  ::-webkit-scrollbar-track{
+    background: none;
+  }
+  ::-webkit-scrollbar-thumb{
+    background: transparent;
+    border-radius: 5px;
+  }
+  .sidebar:hover::-webkit-scrollbar-thumb{
+    background: #717171;
+  }
+  ::-webkit-scrollbar-thumb:hover{
+    background: #888;
+  }
+.body-container{
+    display: flex;
+    position: fixed;
+    height: calc(100vh - 60px);
+    top: 60px;
+  }
+  .more{
+    display:none;
+  }
+.sidebar{
+    background-color: #212121;
+    padding-top: 10px;
+    width: 240px;
+    overflow-y: scroll;
+    color: #fff;
+  }
+  .sidebar a{
+    text-decoration: none;
+    color: #fff;
+  }
+  .sidebar-items{
+    display: flex;
+    flex-direction: column;
+  }
+  .sidebar-item{
+  display: flex;
+  align-items: center;
+  padding: 0 24px;
+  cursor: pointer;
+  height: 40px;
+  }
+  .sidebar-item:hover{
+    background-color: #ccc;
+  }
+  .sidebar-item i{
+    margin-right: 24px;
+  }
+  .user-options{
+    display: flex;
+    align-items: center;
+
+  }
+  .user-options i{
+    margin-left: 25px;
+  }
+.links{
+    display: block;
+    width: 100%;
+    padding: 10px 20px;
+    display: flex;
+    align-items: center;
+    text-transform: capitalize;
+    color: #242424;
+    font-size: 15px;
+    font-weight: 500;
+
+}
+.links img{
+    height: 30px;
+    margin-right: 20px;
+}
+.links:hover, .links.active{
+    background: rgba(0, 0, 0, 0.1);
+    border-radius: 15px;
+}
+.seperator{
+    border: none;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+    margin: 20px;
+}
+
+.fliters{
+    position: fixed;
+    left: 250px;
+    top:60px;
+   width: calc(100% - -250px);
+   height: 60px;
+   background: #212121;
+   border-top: 1px solid #dbdbdb;
+   border-bottom: 1px solid #dbdbdb;
+   padding: 0 20px;
+   display: flex;
+   align-items: center;
+   overflow-x: auto;
+   overflow-y: hidden;
+}
+.fliters::-webkit-scrollbar{
+    display: none;
+}
+.fliter-options{
+    flex: 0 0 auto;
+    padding: 10px 20px;
+    border-radius: 50px;
+    color: #fff;
+    background: #212121;
+    border: 1px solid #dbdbdb;
+    text-transform: capitalize;
+    margin-right: 10px;
+    color: #242424;
+    font-size: 15px;
+    cursor: pointer;
+}
+.fliter-options.active{
+    color: #fff;
+    background: #242424;
+
+}
+.fliter-options{
+    color: #fff;
+}
+.video-container{
+    width: calc(100% - 250px);
+    margin-top: 120px;
+    margin-left: 250px;
+    padding: 20px;
+    display: grid;
+    grid-template-columns:repeat(4, 25%);
+    grid-gap: 20px 5px;
+    overflow-x:hidden ;
+
+}
+.video-container video{
+    width: 85%;
+
+}
+.video{
+    min-height: 250px;
+    height: auto;
+}
+.thumbnail{
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+}
+.content{
+    width: 100%;
+    height: 100px;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+}
+.channel-icon{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+.title{
+    width: 100%;
+    height: 40px;
+    overflow: hidden;
+    margin-left: 10px;
+    color: #fff;
+}
+.channel-name{
+    font-size: 14px;
+    margin: 2px 0;
+    color: #979797;
+}
+.sub{
+    margin-left: 30px;
+}
